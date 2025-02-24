@@ -13,8 +13,8 @@ example:
 is ~~hexxy~~ Hermes Gambit. for most iota types they are directly copied format-wise from ducky
 
 # but I can take iotas from hex to cc but not put them back
-correct. that is because they are either
-A. too dangerous for you to be allowed to do that (gates, entity iotas)
-B. have no cc->hex setup
-for most addons it will be B.
-the reason you can do hex->CC is because there is a catchall incase it cannot convert the iota. and that catchall is just dumping the NBT and sending it to CC.
+correct. that is because they are either<br>
+A. too dangerous for you to be allowed to do that (gates, entity iotas)<br>
+B. have no cc->hex setup<br>
+for most addons it will be B.<br>
+the reason you can do hex->CC is because there is a catchall incase it cannot convert the iota. and that catchall is just dumping the NBT and sending it to CC.<br>
